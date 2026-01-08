@@ -1,0 +1,23 @@
+{
+    "max_single_purchase_by_amount": {
+        "max_amount": 5.0,
+        "users": [
+            "Charlie"
+        ]
+    },
+    "max_total_spent": {
+        "max_spent": 129.0,
+        "users": [
+            "Alice"
+        ]
+    },
+    "average_purchase_value": 40.531666666666666,
+    "average_purchase_amount": 2.1666666666666665,
+    "top_sold_products_by_amount": {
+        "max_total_amount": 5.0,
+        "products": [
+            "Keyboard",
+            "USB Cable"
+        ]
+    }
+}
